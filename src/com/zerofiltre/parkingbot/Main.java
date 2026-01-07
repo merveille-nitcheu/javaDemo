@@ -2,12 +2,17 @@ package com.zerofiltre.parkingbot;
 
 public class Main {
 
-
+/**
+ * ceci est la fonction principale du programme Java
+ * @param args permet de passer des paramètres en ligne de commande
+ */
     public static void main(String[] args) {
-       int length = 180;
-       int width = 120;
-       int surface = length * width;
-       System.out.println("La surface au sol de la voiture est de: "+ surface);
+        getWelcomeMessage(args);
+    
+    }
 
+    private static void getWelcomeMessage(String[] args) {
+        String welcomeMessage = "Hello " + args[0] + " Bienvenue au ParkingBot !\n" ;
+        System.out.println(welcomeMessage) ;
     }
 }
